@@ -3,6 +3,7 @@
 <img width="1920" height="1020" alt="image" src="https://github.com/user-attachments/assets/9b253f26-c11a-4aba-b6d2-9bfceda8f538" />
 
 
+
 **DecodeX** is a production-grade, AI-powered exam preparation platform designed to help students "decode" competitive exams like NIMCET, JEE, NEET, and more. By analyzing previous year papers, DecodeX provides data-driven insights, predicts future trends, and generates personalized study plans.
 
 Video Demo: https://drive.google.com/file/d/1lpPf4PST_zVE3Hv8XknWQy_lAdhTmuAo/view?usp=drivesdk
