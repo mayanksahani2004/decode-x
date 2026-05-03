@@ -1,8 +1,11 @@
 # DecodeX - AI Exam Intelligence Platform
 
-![DecodeX Logo](https://raw.githubusercontent.com/lucide-react/lucide/main/icons/brain-circuit.svg)
+<img width="1920" height="1020" alt="image" src="https://github.com/user-attachments/assets/9b253f26-c11a-4aba-b6d2-9bfceda8f538" />
+
 
 **DecodeX** is a production-grade, AI-powered exam preparation platform designed to help students "decode" competitive exams like NIMCET, JEE, NEET, and more. By analyzing previous year papers, DecodeX provides data-driven insights, predicts future trends, and generates personalized study plans.
+
+Video Demo: https://drive.google.com/file/d/1lpPf4PST_zVE3Hv8XknWQy_lAdhTmuAo/view?usp=drivesdk
 
 ## 🚀 Features
 
@@ -69,10 +72,3 @@ DecodeX implements a triple-layer safety net to ensure students always get their
 2. **Secondary**: Direct Google Gemini API (Gemini 1.5 Flash) if OpenRouter is busy.
 3. **Tertiary**: Subject-Aware Smart Mock Engine that generates high-fidelity data based on official syllabus if all AI providers are unreachable.
 
-## 📄 License
-
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
-
----
-
-Built with ❤️ for students by [Your Name/DecodeX Team]
